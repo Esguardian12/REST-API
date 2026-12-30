@@ -1,0 +1,24 @@
+{
+  "name": "rest-api",
+  "version": "1.0.0",
+  "description": "This will be a repository for a REST API example.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Esguardian12/REST-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Esguardian12/REST-API/issues"
+  },
+  "homepage": "https://github.com/Esguardian12/REST-API#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
